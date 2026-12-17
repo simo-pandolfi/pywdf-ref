@@ -2,7 +2,7 @@
 # Copyright (c) 2026 Simone Pandolfi
 # SPDX-License-Identifier: MIT
 
-# Checks the pywdf R-type examples against the E1/E2 corrections (rswdf VALIDATION.md).
+# Checks the pywdf R-type examples against the E1/E2 corrections (srwdf VALIDATION.md).
 # Usage: python -I rtype_examples_check.py <path to the pywdf package dir that contains core/>
 #   1. |S[up][up]| of every non-root RTypeAdaptor in the examples (E2 requires 0).
 #   2. BaxandallEQ (RTypeAdaptor under IdealVoltageSource) vs UnadaptedBaxandallEQ

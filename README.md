@@ -10,7 +10,8 @@
 This repository is a copy of [gusanthon/pywdf](https://github.com/gusanthon/pywdf)
 at commit `3a1dac9` (tag `orig-3a1dac9`) with three corrections on the
 `fixes` branch, one commit each. It is the reference used to validate
-rswdf (a Rust WDF library) and the
+[srwdf](https://github.com/simo-pandolfi/srwdf) (a Rust WDF library, called
+rswdf in the commit messages) and the
 [py78drums](https://github.com/simo-pandolfi/py78drums) drum machine model.
 Apart from this section and the installation command, this README is the
 original one. In the Citation section, the BibTeX title reads "wave filter

@@ -2,7 +2,7 @@
 # Copyright (c) 2026 Simone Pandolfi
 # SPDX-License-Identifier: MIT
 
-# Checks pywdf OpenCircuit (rswdf VALIDATION.md, D3) in parallel and in series.
+# Checks pywdf OpenCircuit (srwdf VALIDATION.md, D3) in parallel and in series.
 # Usage: python -I open_circuit_check.py <path to the pywdf package dir that contains core/>
 # Expected: pywdf 3a1dac9 (Rp = 0, G = 1e16) fails both cases; the corrected
 # OpenCircuit (Rp = 1e15) gives errors ~1e-14 (parallel) and ~1e-12 (series).
